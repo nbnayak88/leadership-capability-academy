@@ -156,3 +156,45 @@ RAID = [("Risk", "Reflections shared beyond the person who wrote them", "High", 
 
 SUPPORT_NOTE = ("This programme is leadership development. It is not therapy, counselling, medical or financial advice. "
                 "Anyone who needs more support is guided to qualified people, such as an employee assistance service.")
+
+# Programme roles shared by LIT02-LIT12; each programme adds three roles of its own (ROLES = BASE_ROLES + its own).
+BASE_ROLES = [
+ ("Programme Sponsor", "Enterprise Architect", ["setting the reason for the programme", "joining the first cohort", "removing blockers"]),
+ ("Leadership Development Lead", "Business Architect", ["designing the learning journey", "choosing practices", "reporting progress"]),
+ ("Peer Circle Host", "Domain Architect", ["hosting peer circles", "keeping the space safe", "inviting quieter voices"]),
+ ("Line Manager Partner", "Domain Architect", ["making time for practice", "noticing growth", "keeping programme evidence out of ratings"]),
+ ("Inclusion Lead", "Business Architect", ["checking who takes part", "making practices fit different cultures", "inviting under-heard voices"]),
+ ("Wellbeing Partner", "Security Architect", ["setting wellbeing guardrails", "linking to the employee assistance service", "watching for overload"]),
+ ("Learning Experience Designer", "UI-UX Architect", ["making short practice formats", "making them work on shift and on mobile", "testing them with users"]),
+ ("Programme Evaluation Analyst", "Data Architect", ["running the voluntary pulse", "keeping results anonymous", "reporting what changed"]),
+ ("Executive Mentor", "Enterprise Architect", ["mentoring senior leaders", "sharing their own story", "role-modelling the practice"]),
+]
+SRC = {
+ "ccl": ("Center for Creative Leadership — Leadership articles", "https://www.ccl.org/articles/"),
+ "dweck": ("Harvard Business Review — What Having a 'Growth Mindset' Actually Means (Dweck)", "https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means"),
+ "goleman": ("Harvard Business Review — What Makes a Leader? (Goleman)", "https://hbr.org/2004/01/what-makes-a-leader"),
+ "agility": ("Harvard Business Review — Emotional Agility (David and Congleton)", "https://hbr.org/2013/11/emotional-agility"),
+ "auth": ("Harvard Business Review — Discovering Your Authentic Leadership (George et al.)", "https://hbr.org/2007/02/discovering-your-authentic-leadership"),
+ "ibarra": ("Harvard Business Review — The Authenticity Paradox (Ibarra)", "https://hbr.org/2015/01/the-authenticity-paradox"),
+ "goffee": ("Harvard Business Review — Why Should Anyone Be Led by You? (Goffee and Jones)", "https://hbr.org/2000/09/why-should-anyone-be-led-by-you"),
+ "energy": ("Harvard Business Review — Manage Your Energy, Not Your Time (Schwartz and McCarthy)", "https://hbr.org/2007/10/manage-your-energy-not-your-time"),
+ "measure": ("Harvard Business Review — How Will You Measure Your Life? (Christensen)", "https://hbr.org/2010/07/how-will-you-measure-your-life"),
+ "maketime": ("Harvard Business Review — Make Time for the Work That Matters (Birkinshaw and Cohen)", "https://hbr.org/2013/09/make-time-for-the-work-that-matters"),
+ "failure": ("Harvard Business Review — Strategies for Learning from Failure (Edmondson)", "https://hbr.org/2011/04/strategies-for-learning-from-failure"),
+ "argyris": ("Harvard Business Review — Teaching Smart People How to Learn (Argyris)", "https://hbr.org/1991/05/teaching-smart-people-how-to-learn"),
+ "garvin": ("Harvard Business Review — Is Yours a Learning Organization? (Garvin et al.)", "https://hbr.org/2008/03/is-yours-a-learning-organization"),
+ "focused": ("Harvard Business Review — The Focused Leader (Goleman)", "https://hbr.org/2013/12/the-focused-leader"),
+ "humane": ("Center for Humane Technology", "https://www.humanetech.com/"),
+ "trust": ("Harvard Business Review — The Neuroscience of Trust (Zak)", "https://hbr.org/2017/01/the-neuroscience-of-trust"),
+ "social": ("Greater Good Science Center — Social Connection", "https://greatergood.berkeley.edu/topic/social_connection"),
+ "purpose": ("Greater Good Science Center — Purpose", "https://greatergood.berkeley.edu/topic/purpose"),
+ "ethics": ("Harvard Business Review — Ethical Breakdowns (Bazerman and Tenbrunsel)", "https://hbr.org/2011/04/ethical-breakdowns"),
+ "ungc": ("UN Global Compact — The Ten Principles", "https://unglobalcompact.org/what-is-gc/mission/principles"),
+ "sustain": ("Harvard Business Review — Creating Sustainable Performance (Spreitzer and Porath)", "https://hbr.org/2012/01/creating-sustainable-performance"),
+ "who": ("World Health Organization — Mental health at work", "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work"),
+ "crucible": ("Harvard Business Review — Crucibles of Leadership (Bennis and Thomas)", "https://hbr.org/2002/09/crucibles-of-leadership"),
+ "kegan": ("Harvard Business Review — The Real Reason People Won't Change (Kegan and Lahey)", "https://hbr.org/2001/11/the-real-reason-people-wont-change"),
+ "sdg": ("United Nations — The 17 Sustainable Development Goals", "https://sdgs.un.org/goals"),
+ "shared": ("Harvard Business Review — Creating Shared Value (Porter and Kramer)", "https://hbr.org/2011/01/the-big-idea-creating-shared-value"),
+ "wef": ("World Economic Forum — The Future of Jobs Report 2025", "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"),
+}
