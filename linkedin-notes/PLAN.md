@@ -52,7 +52,7 @@ Title banner, eight numbered boxes in two columns, key terms table, one practica
 | Wk | Sunday | Note |
 |---|---|---|
 | 1 | 2027-01-03 | LIT01 Origin Story: The Purpose Nobody Said Out Loud |
-| 2 | 2027-01-10 | LIT02 Origin Story: The incident that started it: one story, one Decision Card |
+| 2 | 2027-01-10 | LIT02 Origin Story: The Mistake Nobody Reported |
 | 3 | 2027-01-17 | LIT03 Origin Story: Calm in the Meeting, Carried It Home |
 | 4 | 2027-01-24 | LIT04 Origin Story: Team First, Then a Review on Their Holiday |
 | 5 | 2027-01-31 | LIT05 Origin Story: Every Day Was Busy; None of It Was Chosen |
